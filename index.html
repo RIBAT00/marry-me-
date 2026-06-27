@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Will You Marry Me?</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+background:pink;
+text-align:center;
+padding-top:100px;
+overflow:hidden;
+}
+button{
+font-size:24px;
+padding:10px 30px;
+margin:20px;
+cursor:pointer;
+}
+#no{
+position:absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>💍 Will You Marry Me Zara and stay forever with me? ❤️</h1>
+
+<button onclick="yesClicked()">Yes 💖</button>
+<button id="no">No 😢</button>
+
+<script>
+const no=document.getElementById("no");
+
+function move(){
+no.style.left=Math.random()*(window.innerWidth-100)+"px";
+no.style.top=Math.random()*(window.innerHeight-50)+"px";
+}
+
+move();
+no.onmouseover=move;
+
+function yesClicked(){
+document.body.innerHTML="<h1 style='margin-top:200px'>🎉 YAYYYYY!! ❤️<br><br>I'm sooo happy to have you as my wife! 💍🥹</h1>";
+}
+</script>
+
+</body>
+</html>
